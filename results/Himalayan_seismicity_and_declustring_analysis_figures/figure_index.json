@@ -1,0 +1,41 @@
+{
+  "figures": {
+    "figure_01_seismicity_map": [
+      "C:\\Users\\bhara\\Downloads\\Earthquake_Declustering_Project\\figures\\Himalayan_seismicity_and_declustring_analysis_figures\\figure_01_seismicity_map.png",
+      "C:\\Users\\bhara\\Downloads\\Earthquake_Declustering_Project\\figures\\Himalayan_seismicity_and_declustring_analysis_figures\\figure_01_seismicity_map.pdf"
+    ],
+    "figure_02_nnd_distributions": [
+      "C:\\Users\\bhara\\Downloads\\Earthquake_Declustering_Project\\figures\\Himalayan_seismicity_and_declustring_analysis_figures\\figure_02_nnd_distributions.png",
+      "C:\\Users\\bhara\\Downloads\\Earthquake_Declustering_Project\\figures\\Himalayan_seismicity_and_declustring_analysis_figures\\figure_02_nnd_distributions.pdf"
+    ],
+    "figure_03_background_aftershock_separation": [
+      "C:\\Users\\bhara\\Downloads\\Earthquake_Declustering_Project\\figures\\Himalayan_seismicity_and_declustring_analysis_figures\\figure_03_background_aftershock_separation.png",
+      "C:\\Users\\bhara\\Downloads\\Earthquake_Declustering_Project\\figures\\Himalayan_seismicity_and_declustring_analysis_figures\\figure_03_background_aftershock_separation.pdf"
+    ],
+    "figure_04_synthetic_comparison": [
+      "C:\\Users\\bhara\\Downloads\\Earthquake_Declustering_Project\\figures\\Himalayan_seismicity_and_declustring_analysis_figures\\figure_04_synthetic_comparison.png",
+      "C:\\Users\\bhara\\Downloads\\Earthquake_Declustering_Project\\figures\\Himalayan_seismicity_and_declustring_analysis_figures\\figure_04_synthetic_comparison.pdf"
+    ],
+    "figure_05_declustering_comparison": [
+      "C:\\Users\\bhara\\Downloads\\Earthquake_Declustering_Project\\figures\\Himalayan_seismicity_and_declustring_analysis_figures\\figure_05_declustering_comparison.png",
+      "C:\\Users\\bhara\\Downloads\\Earthquake_Declustering_Project\\figures\\Himalayan_seismicity_and_declustring_analysis_figures\\figure_05_declustering_comparison.pdf"
+    ],
+    "figure_06_cumulative_rates": [
+      "C:\\Users\\bhara\\Downloads\\Earthquake_Declustering_Project\\figures\\Himalayan_seismicity_and_declustring_analysis_figures\\figure_06_cumulative_rates.png",
+      "C:\\Users\\bhara\\Downloads\\Earthquake_Declustering_Project\\figures\\Himalayan_seismicity_and_declustring_analysis_figures\\figure_06_cumulative_rates.pdf"
+    ],
+    "figure_07_spacetime_evolution": [
+      "C:\\Users\\bhara\\Downloads\\Earthquake_Declustering_Project\\figures\\Himalayan_seismicity_and_declustring_analysis_figures\\figure_07_spacetime_evolution.png",
+      "C:\\Users\\bhara\\Downloads\\Earthquake_Declustering_Project\\figures\\Himalayan_seismicity_and_declustring_analysis_figures\\figure_07_spacetime_evolution.pdf"
+    ],
+    "figure_08_frequency_magnitude": [
+      "C:\\Users\\bhara\\Downloads\\Earthquake_Declustering_Project\\figures\\Himalayan_seismicity_and_declustring_analysis_figures\\figure_08_frequency_magnitude.png",
+      "C:\\Users\\bhara\\Downloads\\Earthquake_Declustering_Project\\figures\\Himalayan_seismicity_and_declustring_analysis_figures\\figure_08_frequency_magnitude.pdf"
+    ],
+    "figure_09_statistical_validation": [
+      "C:\\Users\\bhara\\Downloads\\Earthquake_Declustering_Project\\figures\\Himalayan_seismicity_and_declustring_analysis_figures\\figure_09_statistical_validation.png",
+      "C:\\Users\\bhara\\Downloads\\Earthquake_Declustering_Project\\figures\\Himalayan_seismicity_and_declustring_analysis_figures\\figure_09_statistical_validation.pdf"
+    ]
+  },
+  "failed": []
+}
